@@ -14,3 +14,23 @@ class Main{
         System.out.print(a%10);//4
     }
 }
+
+3.TO PRINT THE FLOAT VALUE GIVEN BY THE USER 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        float F=obj.nextFloat();
+        System.out.print(F);
+    }
+}
+
+4.TO GET EXACTLY TWO DIGITS AFTER THE DECIMAL POINT IN FLOAT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        float F=sc.nextFloat();
+        System.out.printf("%.2f", F);
+    }
+}
