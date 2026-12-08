@@ -72,4 +72,21 @@ class Main{
     }
 }
 
+8.TO CHECK THE GIVEN NUMBER IS POSITIVE,NEGATIVE OR ZERO 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        if(a>0)
+        System.out.print("Positive");
+        else if(a<0)
+        System.out.print("Negative");
+        else
+        System.out.print("Zero");
+    }
+}
+
+
+
 
