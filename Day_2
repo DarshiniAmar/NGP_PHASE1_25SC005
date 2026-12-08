@@ -120,6 +120,17 @@ class Main{
     }
 } 
 
-
+11.LEAP YEAR OR NOT 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int year = obj.nextInt();
+        if(year%400==0 || (year%4==0 && year%100!=0))
+        System.out.print("Leap Year");
+        else
+        System.out.print("Not a Leap Year");
+    }
+}
 
 
