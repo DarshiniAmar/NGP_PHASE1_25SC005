@@ -58,4 +58,18 @@ class Main{
     }
 }
 
+7.GREATEST OF TWO NUMBERS 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       Scanner obj = new Scanner(System.in);
+       int a=obj.nextInt();
+       int b=obj.nextInt();
+       if(a>b)
+       System.out.print(a+" "+"is greater");
+       else
+       System.out.print(b+" "+"is greater");
+    }
+}
+
 
