@@ -17,3 +17,37 @@ class Main{
         }
     }
 }
+
+2.SWITCH STATEMENT 
+   1 CSE 
+   2 EEE
+   3 CSBS 
+   4 CS
+   5 AIML
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        switch(a)
+        {
+            case 1:
+                System.out.print("CSE");
+                break;
+            case 2:
+                System.out.print("EEE");
+                break;
+            case 3:
+                System.out.print("CSBS");
+                break;
+            case 4:
+                System.out.print("CS");
+                break;
+            case 5:
+                System.out.print("AIML");
+                break;
+            default:
+                System.out.print("Invalid");
+        }
+    }
+}
