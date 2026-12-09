@@ -218,3 +218,24 @@ class Main{
         System.out.print(digit);
     }
 }
+
+11.OCCURANCE OF A SPECIFIC NUMBER 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        int s = sc.nextInt();
+        int count=0;
+        int sum;
+        while(num!=0)
+        {
+            sum=num%10;
+            if(sum==s){
+               count++;  
+            }
+            num=num/10;
+        }
+        System.out.print(count);
+    }
+}
