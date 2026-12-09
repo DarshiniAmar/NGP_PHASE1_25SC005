@@ -151,3 +151,18 @@ class Main{
         }
     }
 }
+
+7.MULTIPLICATION TABLE WITHOUT USING * OPERATOR 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int t = sc.nextInt();
+        int mul=0; 
+        for(int i=1;i<=n;i++){
+            mul=mul+t;
+            System.out.println(i+"*"+t+"="+mul);
+        }
+        }
+    }
