@@ -96,3 +96,58 @@ class Main{
         }
     }
 }
+
+5.FACTORIAL OF A NUMBER 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int i = sc.nextInt();
+        int n = sc.nextInt();
+        for(;i<=n;i++){
+            if(n%i==0)
+            System.out.print(i+" ");
+        }
+    }
+}
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int i = sc.nextInt();
+        int n = sc.nextInt();
+        for(;i<=n/2;i++){
+            if(n%i==0)
+            System.out.print(i+" ");
+        }
+        System.out.print(n);
+    }
+}
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int fact=1;
+        for(int i=1;i<=n;i++){
+            fact=fact*i;
+        }
+        System.out.print(fact);
+            }
+}
+
+6.MULTIPLICATION TABLE 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int t = sc.nextInt();
+        for(int i=1;i<=n;i++)
+        {
+            System.out.println(i+"*"+t+"="+i*t);
+        }
+    }
+}
