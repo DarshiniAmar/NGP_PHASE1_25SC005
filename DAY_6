@@ -35,5 +35,67 @@ class Main{
     }
 }
 
-3.
+3.RUNNING SUM OF 1D ARRAY
+class Solution {
+    public int[] runningSum(int[] nums) {
+        int i;
+        for(i=1;i<nums.length;i++)
+        {
+            nums[i]=nums[i-1]+nums[i];    
+        }  
+        return nums; 
+    }
+}
+
+4.PRINT THE ELEMENTS IN A 2D ARRAY 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int r=sc.nextInt();
+        int c=sc.nextInt();
+        int arr[][]=new int[r][c];
+        for(int i=0;i<r;i++)
+        {
+            for(int j=0;j<c;j++)
+            {
+                arr[i][j]=sc.nextInt();
+            }
+        }
+        for(int i=0;i<r;i++,System.out.println())
+        {
+            for(int j=0;j<c;j++)
+            {
+                System.out.print(arr[i][j]+" ");
+            }
+        }
+    }
+}
+
+5.TO PRINT THE DIAGONAL ELEMENTS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[][]=new int[n][n];
+        for(int i=0;i<n;i++)
+        {
+            for(int j=0;j<n;j++)
+            {
+                arr[i][j]=sc.nextInt();
+            }
+        }
+        for(int i=0;i<n;i++)
+        {
+            System.out.print(arr[i][i]+" ");
+           
+        }
+         System.out.println();
+        for(int i=0;i<n;i++)
+        {
+            System.out.print(arr[i][n-1-i]+" ");
+        }
+    }
+}
 
