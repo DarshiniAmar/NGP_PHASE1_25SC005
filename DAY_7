@@ -129,3 +129,20 @@ class Main{
         }
     }
 }
+
+8.REVERSE THE STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String rev=" ";
+        for(char ch:s.toCharArray())
+        {
+            rev=ch+rev;
+        }
+        System.out.print(rev);
+    }
+}
+
+
