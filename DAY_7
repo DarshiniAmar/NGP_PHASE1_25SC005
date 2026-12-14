@@ -31,3 +31,101 @@ class Main{
         System.out.println(count);
     }
 }
+
+3.TO COUNT THE NUMBER OF WORDS IN A GIVEN STRING WITHOUT THE IN-BUILT FUNCTIONS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int word=0;
+        for(char ch:s.toCharArray())
+        {
+            if(ch==' ')
+            word++;
+        }
+        System.out.println(word+1);
+    }
+}
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int word=0;
+        String trimmedtext=s.trim();
+        for(char ch:trimmedtext.toCharArray())
+        {
+            if(ch==' ')
+            word++;
+        }
+        System.out.println(word+1);
+    }
+}
+
+4.COUNT THE NUMBER OF VOWELS IN THE GIVEN STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine().toUpperCase();
+        int count=0;
+        for(char ch:s.toCharArray())
+        {
+            if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U')
+            count++;
+        }
+        System.out.println("The number of vowels = "+count);
+    }
+}
+
+5.PRINTING LETTERS FROM CAPITAL LETTERS TO SMALL LETTERS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String  s = sc.nextLine();
+        for(char ch:s.toCharArray()){
+            ch=(char)(ch+32);
+            System.out.print(ch);
+        }
+    }
+}
+
+6.PRINTING LETTERS FROM TO SMALL LETTERS TO CAPITAL LETTERS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String  s = sc.nextLine();
+        for(char ch:s.toCharArray()){
+            ch=(char)(ch-32);
+            System.out.print(ch);
+        }
+    }
+}
+
+7.CHANGE THE CASE OF THE CHARACTERS 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        for(char ch:s.toCharArray())
+        {
+            if(ch>=65 && ch<=90){
+            ch=(char)(ch+32);
+            System.out.print(ch);
+            }
+            else if(ch>=97 && ch<=122){
+                ch=(char)(ch-32);
+                System.out.print(ch);
+            }
+            else{
+                System.out.print(ch);
+            }
+            
+        }
+    }
+}
