@@ -1,0 +1,33 @@
+1.TO GET A INPUT STRING AND DISPLAY THE STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.next();//ngp cs 
+        System.out.println("The string = "+s);//ngp
+    }
+}
+
+STRING CREATION USING new KEYWORD: String s = new String();  sc.nextLine();
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();//ngp cs
+        System.out.println("The string = "+s);//ngp cs 
+    }
+}
+
+2.TO COUNT THE NUMBER OF CHARACTERS IN A STRING WITHOUT USING IN-BUILT FUNCTIONS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int count=0;
+        for(char ch:s.toCharArray())
+        count++;
+        System.out.println(count);
+    }
+}
