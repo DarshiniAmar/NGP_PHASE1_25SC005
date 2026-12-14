@@ -223,3 +223,40 @@ class Main{
     }
 }
 
+13.APPENDING THE STRING USING STRING BUILDER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        String s1 = obj.nextLine();
+        String s2 = obj.nextLine();
+        StringBuilder obj1=new StringBuilder(s1);
+        obj1.append(s2);
+        System.out.print(obj1);
+    }
+}
+
+14.import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        String s = obj.nextLine();
+        int st = obj.nextInt();
+        int e = obj.nextInt();
+        StringBuilder obj2 = new StringBuilder(s);
+        obj2.delete(st,e);
+        System.out.print(obj2);
+    }
+}
+
+15.import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        String s = obj.nextLine();
+        int ind = obj.nextInt();
+        StringBuilder obj2 = new StringBuilder(s);
+        obj2.deleteCharAt(ind);
+        System.out.print(obj2);
+    }
+}
