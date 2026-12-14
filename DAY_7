@@ -201,3 +201,25 @@ class Main{
     }
 }
 
+12.REVERSE EACH WORD IN A STRING 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String a[]=s.split(" ");
+        String res="";
+        for(String w:a)
+        {
+            String rev="";
+            for(char ch:w.toCharArray())
+            {
+                rev=ch+rev;
+                
+            }
+            res=res+rev+" ";
+        }
+        System.out.print(res);
+    }
+}
+
