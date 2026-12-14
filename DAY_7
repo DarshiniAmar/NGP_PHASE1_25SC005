@@ -145,4 +145,42 @@ class Main{
     }
 }
 
+9.TO PRINT THE UNIQUE CHARACTERS IN A STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int arr[]=new int[256];
+        for(char ch:s.toCharArray())
+        {
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++)
+        {
+            if(arr[i]==1)
+            System.out.print((char)(i));
+        }
+    }
+}
+
+10.FREQUENCY OF THE CHARACTERS 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int arr[]=new int[256];
+        for(char ch:s.toCharArray())
+        {
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++)
+        {
+            if(arr[i]>0)
+            System.out.println((char)(i)+" = "+arr[i]);
+        }
+    }
+}
+
 
