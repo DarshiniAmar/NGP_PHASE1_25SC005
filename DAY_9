@@ -78,3 +78,31 @@ class Main{
         Main obj=new Main(l,b);
     }
 }
+
+5.Calculate Simple Interest
+Question: Initialize principal, rate and time using a constructor.
+import java.util.*;
+class Main{
+    int principalamt;
+    int time;
+    int rate;
+    Main(int p,int t,int r)
+    {
+        this.principalamt=p;
+        this.time=t;
+        this.rate=r;
+    }
+    void display()
+    {
+        int SI = (principalamt*time*rate)/100;
+        System.out.print("Simple Interest = "+SI);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int p=sc.nextInt();
+        int t=sc.nextInt();
+        int r=sc.nextInt();
+        Main obj=new Main(p,r,t);
+        obj.display();
+    }
+}
