@@ -106,3 +106,25 @@ class Main{
         obj.display();
     }
 }
+
+6.Find Square and Cube
+Question: Initialize a number using a constructor and find its square and cube.
+import java.util.*;
+class Main{
+    int number;
+    Main(int n)
+    {
+        this.number=n;
+    }
+    void display()
+    {
+        System.out.println("Power of 2 = "+(int)Math.pow(number,2));
+        System.out.println("Power of 3 = "+(int)Math.pow(number,3));
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main obj = new Main(n);
+        obj.display();
+    }
+}
