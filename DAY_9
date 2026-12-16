@@ -128,3 +128,29 @@ class Main{
         obj.display();
     }
 }
+
+7.TO CHECK THE NUMBER IS PERFECT SQUARE OR NOT USING METHOD NO ARGUMENT AND NO RETURN TYPE
+import java.util.*;
+class Main{
+    void ps()
+    {
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt();
+        int count=0;
+        for(int i=1;i<=n;i++)
+        {
+            if(i*i==n)
+            {
+                count=1;
+                System.out.print("The number is perfect square");
+                break;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Main obj2=new Main();
+        obj2.ps();
+    }
+}
+
+
