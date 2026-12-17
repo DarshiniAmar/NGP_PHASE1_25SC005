@@ -165,4 +165,23 @@ class Main{
 } //SHOWS ERROR 
 
 7.FINAL METHOD 
+class Grandfather{
+    final void display()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void display()
+    {
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Father obj=new Father();
+        obj.display();
+    }
+} //SHOWS ERROR 
 
+8.
