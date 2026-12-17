@@ -134,3 +134,35 @@ class Main{
         g.gen1();
     }
 }
+
+5.FINAL CLASS
+class A{
+    final void display()
+    {
+        System.out.println("this is class A");
+    }
+}
+class B extends A{
+    void display()
+    {
+        System.out.println("this is class B");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        B obj=new B();
+        obj.display();
+    }
+} //SHOWS ERROR 
+
+6.FINAL VARIABLE 
+class Main{
+    public static void main (String[] args) {
+        final int a=10;
+        a=20;
+        System.out.print(a);
+    }
+} //SHOWS ERROR 
+
+7.FINAL METHOD 
+
