@@ -20,3 +20,70 @@ class Main{
         obj.gen1();
     }
 }
+
+2.MULTILEVEL INHERITANCE 
+class grandfather{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class father extends grandfather
+{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class son extends father{
+    void gen3()
+    {
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        son s=new son();
+        s.gen3();
+        s.gen2();
+        s.gen1();
+        father f=new father();
+        f.gen2();
+        f.gen1();
+        grandfather g=new grandfather();
+        g.gen1();
+    }
+}
+
+3.HIERARCHICAL INHERITANCE
+class father{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class son extends father
+{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class daughter extends father{
+    void gen3()
+    {
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        daughter d=new daughter();
+        d.gen3();
+        d.gen1();
+        son s=new son();
+        s.gen2();
+        s.gen1();
+        father f=new father();
+        f.gen1();
+    }
+}
