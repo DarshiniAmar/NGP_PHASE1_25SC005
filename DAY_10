@@ -1,0 +1,22 @@
+1.SINGLE INHERITANCE 
+class Grandfather{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Father obj=new Father();
+        Grandfather g=new Grandfather();
+        g.gen1();
+        obj.gen2();
+        obj.gen1();
+    }
+}
