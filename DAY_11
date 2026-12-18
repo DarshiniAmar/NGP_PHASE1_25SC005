@@ -169,3 +169,31 @@ class Main{
 }
 }
 
+5.METHOD OVERRIDING
+class Payment{
+    void pay()
+    {
+        System.out.println("payment should be processed by the bank");
+    }
+}
+class gpay extends Payment{
+    void pay()
+    {
+        System.out.println("Pin is required");
+    }
+}
+class Creditcard extends gpay{
+    void pay()
+    {
+        System.out.println("Number and expiry date is required");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Payment g=new gpay();
+        g.pay();
+        Payment c=new Creditcard();
+        c.pay();  
+    }
+}
+
