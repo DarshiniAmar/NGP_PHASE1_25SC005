@@ -1,4 +1,4 @@
-1.METHOD OVERLOADING . DIFFERENT NUMBER OF PARAMETERS
+1.METHOD OVERLOADING-DIFFERENT NUMBER OF PARAMETERS
 import java.util.*;
 class Main{
     void add(int a,int b)
@@ -20,5 +20,51 @@ class Main{
     }
 }
 
+2.METHOD OVERLOADING-DIFFERENT TYPES OF PARAMETERS
+import java.util.*;
+class Main{
+    void display(int a,float b)
+    {
+        System.out.println(a);
+        System.out.println(b);
+    }
+    void display(double c,char d)
+    {
+        System.out.println(c);
+        System.out.println(d);
+    }
+public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int a=sc.nextInt();
+    float b=sc.nextFloat();
+    double c=sc.nextDouble();
+    char d=sc.next().charAt(0);
+    Main obj=new Main();
+    obj.display(a,b);
+    obj.display(c,d);
+}
+}
 
+3.METHOD OVERLOADING-DIFFERENT ORDER OF PARAMETERS
+import java.util.*;
+class Main{
+    void display(int a,char d)
+    {
+        System.out.println(a);
+        System.out.println(d);
+    }
+    void display(char a,int d)
+    {
+        System.out.println(a);
+        System.out.println(d);
+    }
+public static void main (String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int a=sc.nextInt();
+    char d=sc.next().charAt(0);
+    Main obj=new Main();
+    obj.display(a,d);
+    obj.display(d,a);
+}
+}
 
