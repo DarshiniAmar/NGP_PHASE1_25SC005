@@ -359,3 +359,57 @@ class Main{
     }
 }
 
+8.An online shopping application supports different payment methods such as Google Pay and Credit Card.
+
+The application wants to implement a common interface called Payment to process different payment methods.
+
+Requirements:
+1. Create an interface Payment.
+2. Declare an abstract method pay(double amount).
+3. Create two classes GooglePay and CreditCard that implement the interface.
+4. Override the pay() method in both classes.
+5. Get the payment amount and payment choice from the user.
+6. Display the payment details.
+import java.util.*;
+interface payment{
+    void pay(double amount);
+}
+class GooglePay implements payment{
+    public void pay(double amount)
+    {
+        System.out.println("The amount paid: "+amount);
+        System.out.println("The payment can be done easily by GooglePay");
+    }
+}
+class CreditCard implements payment{
+    public void pay(double amount)
+    {
+        System.out.println("The amount paid: "+amount);
+        System.out.println("The payment is done using CreditCard");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("The payment amount: ");
+        double amount=sc.nextDouble();
+        System.out.println("The payment method: ");
+        String paymentmethod=sc.next();
+        switch(paymentmethod)
+        {
+            case "GooglePay":  
+                GooglePay g=new GooglePay();
+                g.pay(amount);
+                break;
+            case "CreditCard":
+                CreditCard c=new CreditCard();
+                c.pay(amount);
+                break;
+            default:
+                System.out.println("Invalid choice");
+                break;
+        }  
+                
+    }
+}
+
