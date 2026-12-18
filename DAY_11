@@ -290,3 +290,72 @@ class Main {
 		t.calculateArea();
 	}
 }
+
+7.ABSTRACT CLASS 
+abstract class Vehicle{
+    abstract void start();
+}
+class Car extends Vehicle{
+    void start()
+    {
+        System.out.println("car starts with the help of key");
+    }
+    
+}
+class Bike extends Vehicle{
+    void start()
+    {
+        System.out.println("bike starts by selfstart");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+       Car obj1=new Car();
+       obj1.start();
+       Bike obj2=new Bike();
+       obj2.start();
+    }
+}
+
+8.INTERFACE
+interface Camera
+{
+    void photo();
+}
+interface Music
+{
+    void songs();
+}
+class Vivo implements Camera,Music
+{
+    public void photo()
+    {
+        System.out.println("Clarity is good");
+    }
+    public void songs()
+    {
+        System.out.println("the songs are good to hear");
+    }
+}
+class Oppo implements Camera,Music
+{
+    public void photo()
+    {
+        System.out.println("Clarity is average");
+    }
+    public void songs()
+    {
+        System.out.println("the songs are good");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Vivo v=new Vivo();
+        v.photo();
+        v.songs();
+        Oppo op=new Oppo();
+        op.photo();
+        op.songs();
+    }
+}
+
