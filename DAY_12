@@ -95,3 +95,55 @@ class Main{
         System.out.print(obj.size());
     }
 }
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++)
+        {
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(100));
+        obj.set(3,70);
+        System.out.println(obj);
+        System.out.println(obj.get(2));
+        System.out.println(obj.size());
+        System.out.println(obj.contains(20));
+        obj.clear();
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
+    }
+}
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++)
+        {
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(100));
+        obj.set(3,70);
+        System.out.println(obj);
+        System.out.println(obj.get(2));
+        System.out.println(obj.size());
+        System.out.println(obj.contains(20));
+        obj.clear();
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
+        obj.add(10);
+        obj.add(25);
+        obj.add(77);
+        System.out.println(obj.indexOf(90));
+    }
+}
+
+
