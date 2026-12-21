@@ -40,3 +40,58 @@ class Main{
         System.out.print(obj);
     }
 }
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n= sc.nextInt();
+        for(int i=0;i<n;i++)
+        {
+            obj.add(sc.nextInt());
+        }
+        obj.add(5,60);
+        obj.add(6,70);
+        System.out.println(obj);
+        System.out.print(obj.get(5));
+
+    }
+}
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++)
+        {
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.remove(5);
+        obj.set(3,70);
+        System.out.println(obj);
+        System.out.print(obj.get(2));
+    }
+}
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++)
+        {
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(100));
+        obj.set(3,70);
+        System.out.println(obj);
+        System.out.print(obj.get(2));
+        System.out.print(obj.size());
+    }
+}
