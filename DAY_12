@@ -1,1 +1,42 @@
+1.ARRAYLIST EXAMPLE 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        obj.add(10);
+        obj.add(20);
+        obj.add("Hello");
+        obj.add('a');
+        obj.add(3,5);
+        obj.add(9.0);
+        System.out.print(obj);
+    }
+}
 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++)
+        {
+            obj.add(sc.next());
+        }
+        System.out.print(obj);
+    }
+}
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++)
+        {
+            obj.add(sc.nextInt());
+        }
+        System.out.print(obj);
+    }
+}
