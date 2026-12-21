@@ -260,6 +260,121 @@ class Main{
     }
 }
 
+3.A college wants to develop a simple Student Marks Management System using Java ArrayList.
+The application should collect marks from students and calculate their total and average marks.
+Problem Statement
+Create a Java program using a class called Student.
+Sample Input
+Enter 5 subject marks:
+80
+90
+75
+60
+85
+Expected Output
+Student Marks:
+80
+90
+75
+60
+85
+Total Marks: 390
+Average Marks: 78.0
+
+import java.util.*;
+class Student{
+    public static void main (String[] args) {
+        ArrayList<Integer> obj=new ArrayList();
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter 5 subject marks: ");
+        int n=sc.nextInt();
+        int total=0;
+        for(int i=0;i<n;i++)
+        {
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        for(int m:obj)
+        {
+            total=total+m;
+        }
+        System.out.println("Total marks: "+total);
+        double average=total/n;
+        System.out.println("Average of the marks: "+average);
+        
+    }
+}
+
+4.Scenario: Supermarket Billing System
+A supermarket wants to develop a Java application to calculate customers' shopping bills. The application should collect the prices of 5 products and calculate the total amount, discount and final bill.
+Problem Statement
+Create a Java program using a class called Shopping.
+Calculate the discount based on the following conditions:
+Total purchase amount	Discount
+Below ₹1,000	        No discount
+₹1,000 – ₹2,999	          10%
+₹3,000 – ₹4,999	          15%
+₹5,000 and above	      20%
+Sample Input
+Enter 5 product prices:
+500
+1200
+800
+1500
+1000
+Expected Output
+Product Prices:
+500
+1200
+800
+1500
+1000
+Total Amount: Rs. 5000
+Discount: 20%
+Discount Amount: Rs. 1000
+Final Bill Amount: Rs. 4000
+
+import java.util.*;
+class Shopping
+{
+    public static void main (String[] args) {
+        ArrayList <Integer> obj = new ArrayList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        double discount = 0;
+        float total = 0;
+        for(int i=0;i<5;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        for(int i : obj)
+        total+=i;
+        double disamt;
+        System.out.println("Total Amount :" + total);
+        if (total >=1000 && total <3000){
+        disamt = (total*(0.10));
+        System.out.println("Discount : 10%");
+        System.out.println("Discounted Amount : "+ disamt);
+        }
+        else if (total>=3000 && total <5000){
+        disamt = (total*(0.15));
+        System.out.println("Discount : 15%");
+        System.out.println("Discounted Amount : "+ disamt);
+        
+        }
+        else if (total >=5000){
+        disamt = (total*(0.20));
+        System.out.println("Discount : 20%");
+        System.out.println("Discounted Amount : "+ disamt);
+        }
+        else {
+        disamt = total;
+        System.out.println("No Discount");
+        System.out.println("Discounted Amount : "+ disamt);
+        }
+        discount = total-disamt;
+
+        System.out.println("Final Amount : "+discount);
+    }
+}
 
 
 
