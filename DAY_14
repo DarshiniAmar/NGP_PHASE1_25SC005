@@ -1,0 +1,70 @@
+1.HEAD RECURSION:
+class Main{
+    static void display(int n)
+    {
+        if(n>0)
+        {
+            System.out.print(n+" ");
+            display(n-1);
+        }
+    }
+public static void main (String[] args) {
+    int n=3;
+    display(n);
+}
+}
+
+2.TAIL RECURSION:
+class Main{
+    static void display(int n)
+    {
+        if(n>0)
+        {
+           display(n-1);
+           System.out.print(n+" ");
+        }
+    }
+    public static void main (String[] args) {
+        int n=5;
+        display(n);
+    }
+}
+
+3.SUM OF THE NATURAL NUMBERS:
+import java.util.*;
+class Main{
+    static int display(int n)
+    {
+        if(n==0)
+        return 0;
+        int res=display(n-1);
+        return n+res;
+    }
+    public static void main (String[] args) {
+       Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       int ans=display(n);
+       System.out.println(ans);
+    }
+}
+
+4.FACTORIAL
+import java.util.*;
+class Main{
+    static int display(int n)
+    {
+        if(n==0 || n==1)
+        return 1;
+        int fact=display(n-1);
+        return n*fact;
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int res=display(n);
+        System.out.print(res);
+        
+    }
+}
+
+5.
