@@ -67,4 +67,38 @@ class Main{
     }
 }
 
-5.
+5.FIBONACCI SERIES
+import java.util.*;
+class Main{
+    static int display(int n)
+    {
+        if(n<=1)
+        return n;
+        int num1=display(n-1);
+        int num2=display(n-2);
+        return num1+num2;
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        System.out.print(display(n));
+        
+    }
+}
+
+6.import java.util.*;
+static void fun(int n)
+{
+    if(n==0)
+    return;
+    fun(n-1);
+    fun(n-1);
+    System.out.print("*");
+}
+public static void main (String[] args) {
+    fun(3);
+}
+OUTPUT:
+*******
+
+7.
