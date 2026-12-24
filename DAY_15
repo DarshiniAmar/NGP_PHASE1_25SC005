@@ -41,3 +41,28 @@ class Main{
         System.out.print(max(arr,n));
     }
 }
+
+3.SWAPPING THE ELEMENTS IN AN ARRAY USING RECURSION
+import java.util.*;
+class Main{
+     static void max(int arr[],int s,int e){
+         if(s>=e)
+         return;
+         int temp=arr[s];
+         arr[s]=arr[e];
+         arr[e]=temp;
+         max(arr,s+1,e-1);
+     }
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        max(arr,0,n-1);
+        for(int i=0;i<n;i++)
+        System.out.print(arr[i]+" ");
+    }
+}
+
+
