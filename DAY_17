@@ -1,0 +1,62 @@
+1.DOUBLY CIRCULAR LINKED LIST 
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n=new Node(d);
+        if(head==null)
+        {
+            head=n;
+            tail=n;
+            head.prev=n;
+            tail.prev=n;
+        }
+        else{
+            tail.next=n;
+            n.prev=tail;
+            n.next=head;
+            head.prev=n;
+            tail=n;
+            
+        }
+    }
+    void display()
+    {
+        if(head==null)
+        {
+            System.out.println("Linked List is empty");
+            return;
+        }
+        else{
+            Node tail=head;
+            do{
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }while(tail!=head);
+        }
+        
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        Main m=new Main();
+        for(int i=0;i<n;i++)
+        {
+            int d=sc.nextInt();
+            m.insert(d);
+        }
+        m.display();
+    }
+}
