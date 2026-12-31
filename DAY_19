@@ -1,0 +1,93 @@
+1.QUEUE IN LINKED LIST
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+    }
+}
+class Queue{
+    private Node rear;
+    private Node front;
+    Queue()
+    {
+       this.rear=null;
+       this.front=null;
+    }
+    void enqueue(int d)
+    {
+        Node n=new Node(d);
+        if(rear==null)
+        {
+            front=n;
+            rear=n;
+        }
+        else{
+        rear.next=n;
+        rear=n;
+        System.out.print(rear.data+" ");
+        }
+    }
+    void dequeue()
+    {
+        if(front==null)
+        {
+            System.out.println("Queue is empty");
+            return;
+        }
+        System.out.print(front.data+" ");
+        front=front.next;
+        
+    }
+    void display()
+    {
+        if(front==null)
+        {
+            System.out.println("Queue is empty");
+            return;
+        }
+        else{
+            Node tail=front;
+            while(tail!=null)
+            {
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+            
+        }
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        Queue q=new Queue();
+        while(true)
+        {
+            System.out.println("1.enqueue");
+            System.out.println("2.dequeue");
+            System.out.println("3.display");
+            int n=sc.nextInt();
+            switch(n)
+            {
+                case 1:
+                    System.out.print("Enter the element: ");
+                    int d=sc.nextInt();
+                    q.enqueue(d);
+                    break;
+                case 2:
+                    q.dequeue();
+                    break;
+                case 3:
+                    q.display();
+                    break;
+                default:
+                    return;
+                    
+            }
+        }
+    }
+}
+
